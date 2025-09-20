@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form_js</title>
+</head>
+
+<body style="background-color: #f8f9fa; margin: 0; padding: 20px;">
+    
+    <div style="max-width: 900px; margin: 0 auto; padding: 20px; border-radius: 8px;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <img style="width: 72px; height: auto; margin-bottom: 15px;" src="https://getbootstrap.com/docs/5.2/assets/brand/bootstrap-logo.svg" alt="bootstrap-logo">
+            <h2 style="font-size: 2rem; margin: 0;">Checkout form</h2>
+            <p style="line-height: 1.5;">Below is an example form built with basic HTML controls.  Each required form group has a validation state that can be triggered by attempting to submit the form without completing it.</p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 30px;">
+            <div style="flex: 1; min-width: 300px; order: 2;">
+                <h4 style="font-size: 1.5rem; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: #0d6efd;">Your cart</span>
+                    <span style="background-color: #0d6efd; color: white; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem;">3</span>
+                </h4>
+                <ul style="list-style-type: none; padding: 0; border: 1px solid #dee2e6; border-radius: 5px; margin-bottom: 15px;">
+                    <li style="padding: 10px; border-bottom: 1px solid #dee2e6; display: flex; justify-content: space-between; align-items: center;">
+                        <div style="line-height: 1.2;">
+                            <h6 style="font-size: 1rem; margin: 0;">Product name</h6>
+                            <small style="color: #6c757d;">Brief description</small>
+                        </div>
+                        <span style="color: #6c757d;">$12</span>
+                    </li>
+                    <li style="padding: 10px; border-bottom: 1px solid #dee2e6; display: flex; justify-content: space-between; align-items: center;">
+                        <div style="line-height: 1.2;">
+                            <h6 style="font-size: 1rem; margin: 0;">Second product</h6>
+                            <small style="color: #6c757d;">Brief description</small>
+                        </div>
+                        <span style="color: #6c757d;">$8</span>
+                    </li>
+                    <li style="padding: 10px; border-bottom: 1px solid #dee2e6; display: flex; justify-content: space-between; align-items: center;">
+                        <div style="line-height: 1.2;">
+                            <h6 style="font-size: 1rem; margin: 0;">Third item</h6>
+                            <small style="color: #6c757d;">Brief description</small>
+                        </div>
+                        <span style="color: #6c757d;">$5</span>
+                    </li>
+                    <li style="padding: 10px; border-bottom: 1px solid #dee2e6; display: flex; justify-content: space-between; align-items: center; background-color: #f8f9fa;">
+                        <div style="color: #198754;">
+                            <h6 style="font-size: 1rem; margin: 0;">Promo code</h6>
+                            <small>EXAMPLECODE</small>
+                        </div>
+                        <span style="color: #198754;">-$5</span>
+                    </li>
+                    <li style="padding: 10px; display: flex; justify-content: space-between; align-items: center;">
+                        <span>Total (USD)</span>
+                        <strong style="font-weight: bold;">$20</strong>
+                    </li>
+                </ul>
+                <form>
+                    <div style="display: flex;">
+                        <input type="text" style="flex: 1; padding: 8px; border: 1px solid #ced4da; border-radius: 4px; border-top-right-radius: 0; border-bottom-right-radius: 0;" placeholder="Promo code">
+                        <button type="submit" style="padding: 8px 12px; border: 1px solid #6c757d; background-color: #6c757d; color: white; border-radius: 4px; border-top-left-radius: 0; border-bottom-left-radius: 0; cursor: pointer;">Redeem</button>
+                    </div>
+                </form>
+            </div>
+
+            <div style="flex: 2; min-width: 400px;">
+                <h4 style="font-size: 1.5rem; margin-bottom: 15px;">Billing address</h4>
+                <form>
+                    <div style="margin-bottom: 15px; display: flex; gap: 15px;">
+                        <div style="flex: 1;">
+                            <label for="firstName" style="display: block; margin-bottom: 5px;">First name</label>
+                            <input type="text" id="firstName" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                        <div style="flex: 1;">
+                            <label for="lastName" style="display: block; margin-bottom: 5px;">Last name</label>
+                            <input type="text" id="lastName" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label for="username" style="display: block; margin-bottom: 5px;">Username</label>
+                        <div style="display: flex;">
+                            <span style="padding: 8px 12px; background-color: #e9ecef; border: 1px solid #ced4da; border-radius: 4px; border-right: none;">@</span>
+                            <input type="text" id="username" placeholder="Username" style="flex: 1; padding: 8px; border: 1px solid #ced4da; border-radius: 4px; border-top-left-radius: 0; border-bottom-left-radius: 0;">
+                        </div>
+                    </div>
+                
+                    <div style="margin-bottom: 15px;">
+                        <label for="email" style="display: block; margin-bottom: 5px;">Email <span style="color: #6c757d;">(Optional)</span></label>
+                        <input type="email" id="email" placeholder="you@example.com" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label for="address" style="display: block; margin-bottom: 5px;">Address</label>
+                        <input type="text" id="address" placeholder="1234 Main St" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label for="address2" style="display: block; margin-bottom: 5px;">Address 2 <span style="color: #6c757d;">(Optional)</span></label>
+                        <input type="text" id="address2" placeholder="Apartment or suite" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label for="birthdate" style="display: block; margin-bottom: 5px;">Birth date</label>
+                        <input type="date" id="birthdate" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;" required>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; margin-bottom: 15px;">
+                        <div style="flex: 1;">
+                            <label for="country" style="display: block; margin-bottom: 5px;">Country</label>
+                            <select id="country" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                                <option value="">Choose...</option>
+                                <option>United States</option>
+                            </select>
+                        </div>
+                        <div style="flex: 1;">
+                            <label for="state" style="display: block; margin-bottom: 5px;">State</label>
+                            <select id="state" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                                <option value="">Choose...</option>
+                                <option>California</option>
+                            </select>
+                        </div>
+                        <div style="flex: 1;">
+                            <label for="zip" style="display: block; margin-bottom: 5px;">Zip</label>
+                            <input type="text" id="zip" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                    </div>
+
+                    <hr style="margin: 24px 0; border: 0; border-top: 1px solid #dee2e6;">
+
+                    <div style="margin-bottom: 10px;">
+                        <input type="checkbox" id="same-address" style="margin-right: 5px;">
+                        <label for="same-address">Shipping address is the same as my billing address</label>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="save-info" style="margin-right: 5px;">
+                        <label for="save-info">Save this information for next time</label>
+                    </div>
+
+                    <hr style="margin: 24px 0; border: 0; border-top: 1px solid #dee2e6;">
+
+                    <h4 style="font-size: 1.5rem; margin-bottom: 15px;">Payment</h4>
+
+                    <div style="margin-bottom: 15px;">
+                        <div style="margin-bottom: 5px;">
+                            <input type="radio" id="credit" name="paymentMethod" checked style="margin-right: 5px;">
+                            <label for="credit">Credit card</label>
+                        </div>
+                        <div style="margin-bottom: 5px;">
+                            <input type="radio" id="debit" name="paymentMethod" style="margin-right: 5px;">
+                            <label for="debit">Debit card</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="paypal" name="paymentMethod" style="margin-right: 5px;">
+                            <label for="paypal">PayPal</label>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 20px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <label for="cc-name" style="display: block; margin-bottom: 5px;">Name on card</label>
+                            <input type="text" id="cc-name" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                            <small style="color: #6c757d;">Full name as displayed on card</small>
+                        </div>
+                        <div style="flex: 1; min-width: 200px;">
+                            <label for="cc-number" style="display: block; margin-bottom: 5px;">Credit card number</label>
+                            <input type="text" id="cc-number" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                        <div style="flex: 1; min-width: 100px;">
+                            <label for="cc-expiration" style="display: block; margin-bottom: 5px;">Expiration</label>
+                            <input type="text" id="cc-expiration" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                        <div style="flex: 1; min-width: 100px;">
+                            <label for="cc-cvv" style="display: block; margin-bottom: 5px;">CVV</label>
+                            <input type="text" id="cc-cvv" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+                        </div>
+                    </div>
+
+                    <hr style="margin: 24px 0; border: 0; border-top: 1px solid #dee2e6;">
+
+                    <button type="submit" style="width: 100%; padding: 12px; font-size: 1.25rem; background-color: #0d6efd; color: white; border: none; border-radius: 4px; cursor: pointer;">Continue to checkout</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer style="text-align: center; color: #6c757d; margin-top: 40px; padding-top: 40px; border-top: 1px solid #dee2e6;">
+        <p style="margin: 0 0 10px;">&copy; 2017-2022 Company Name</p>
+        <ul style="list-style: none; padding: 0; display: inline-block;">
+            <li style="display: inline-block; margin-right: 15px;"><a href="#" style="color: #0d6efd; text-decoration: none;">Privacy</a></li>
+            <li style="display: inline-block; margin-right: 15px;"><a href="#" style="color: #0d6efd; text-decoration: none;">Terms</a></li>
+            <li style="display: inline-block;"><a href="#" style="color: #0d6efd; text-decoration: none;">Support</a></li>
+        </ul>
+    </footer>
+</div>
+
+<script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var form = document.getElementById('checkoutForm');
+            var requiredInputs = form.querySelectorAll('[required]');
+            
+            form.addEventListener('submit', function(event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                var allValid = true;
+
+                requiredInputs.forEach(function(input) {
+                    var feedbackDiv = document.getElementById(input.id + 'Feedback');
+                    if (input.value.trim() === '') {
+                        if (feedbackDiv) {
+                            feedbackDiv.style.display = 'block';
+                        }
+                        input.style.borderColor = '#dc3545';
+                        allValid = false;
+                    } else {
+                        if (feedbackDiv) {
+                            feedbackDiv.style.display = 'none';
+                        }
+                        input.style.borderColor = '#28a745';
+                    }
+                });
+
+                var paymentMethodRadios = document.querySelectorAll('input[name="paymentMethod"]');
+                var paymentMethodSelected = false;
+                for (var i = 0; i < paymentMethodRadios.length; i++) {
+                    if (paymentMethodRadios[i].checked) {
+                        paymentMethodSelected = true;
+                        break;
+                    }
+                }
+                var paymentMethodFeedback = document.getElementById('paymentMethodFeedback');
+                if (!paymentMethodSelected) {
+                    paymentMethodFeedback.style.display = 'block';
+                    allValid = false;
+                } else {
+                    paymentMethodFeedback.style.display = 'none';
+                }
+
+                if (allValid) {
+                    alert('폼이 성공적으로 제출되었습니다!');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form_nostyle</title>
+</head>
+<body>
+    <div>
+        <img style="width: 100px; height: auto;" src="https://getbootstrap.com/docs/5.2/assets/brand/bootstrap-logo.svg" alt="bootstrap-logo">
+        <h2>Checkout form</h2>
+        Below is an example form built entirely with Bootstrap’s form controls. Each required form group has a validation state that can be triggered by attempting to submit the form without completing it.
+    </div> 
+
+    <div>
+        <h4>
+            <span>
+                Your cart
+            </span>
+            <span>3</span>
+        </h4>
+        <ul>
+            <li>
+                <div>
+                    <h6>Product name</h6>
+                    <small>Brief description</small>
+                </div>
+                <span>$12</span>
+            </li>
+            <li>
+                <div>
+                    <h6>Second product</h6>
+                    <small>Brief description</small>
+                </div>
+                <span>$8</span>
+            </li>
+            <li>
+                <div>
+                    <h6>Third item</h6>
+                    <small>Brief description</small>
+                </div>
+                <span>$5</span>
+            </li>
+            <li>
+                <div>
+                    <h6>Ptomo code</h6>
+                    <small>EXAMPLECODE</small>
+                </div>
+                <span>-$5</span>
+            </li>
+            <li>
+                <span>Total (USD)</span>
+                <strong>$20</strong>
+            </li>
+    </div>
+    
+    <form>
+        <div>
+            <input type="text" class="form-control" placeholder="Promo code">
+            <button type="submit">Redeem</button>
+        </div>
+    </form>
+
+    <div>
+        <h4>Billing address</h4>
+        <form>
+            <div>
+                <label for="firstname">First name</label>
+                <input type="text" id="firstname" name="firstname" />
+                <div>
+                    Vaild first name is required.
+                </div>
+            </div>
+        
+    
+            <div>
+                <label for="input_lastname">Last name</label>
+                <input type="text" id="input_lastname" name="lastname" />
+                <div>
+                     Vaild last name is required.
+                </div>
+            </div>
+
+            <div>
+                <label for="userbname">Username</label>
+                <div>
+                    <span>@</span>
+                    <input type="text" id="username" placeholder="Username" required>
+                    <div>
+                        Your username is required.
+                    </div>
+                </div>
+            </div>
+        
+            <div>
+                <label for="email">Email<span>(Optional)</span></label>
+                <input type="email" id="email" placeholder="you@example.com">
+                <div>
+                    Please enter a valid email address for shipping updates.
+                </div>
+            </div>
+
+            <div>
+                <label for="address">Address</label>
+                <input type="text" id="address" placeholder="1234 Main St" required>
+                <div>
+                    Please enter your shipping address.
+                </div>
+            </div>
+
+            <div>
+                <label for="address2">Address 2<span>(Optional)</span></label>
+                <input type="text" id="address2" placeholder="Apartment or suite">
+            </div>
+
+            <div>
+                <label for="birthdate">Birth date</label>
+                <input type="date" id="Birthdate" required>
+            </div>
+
+            <div>
+                <label for="country">Country</label>
+                <seleect id="country" required>
+                    <option value="">Choose...</option>
+                    <option>United States</option>
+                </seleect>
+                <div>
+                    Please select a valid state.
+                </div>
+            </div>
+
+            <div>
+                <label for="state">State</label>
+                <select id="state" required>
+                    <option value="">Choose...</option>
+                    <option>California</option>
+                </select>
+                <div>
+                    Please provide a valid state.
+                </div>
+            </div>
+
+            <div>
+                <label for="zip">Zip</label>
+                <input type="text" id="zip" required>
+                <div>
+                    Zip code required.
+                </div>
+            </div>
+            
+            <hr>
+
+            <div>
+                <input type="checkbox" id="same-address">
+                <label for="same-address">Shipping address is the same as my building address</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="save-info">
+                <label for="save-info">Save this information for next time</label>
+            </div>
+
+            <hr>
+
+            <h4>Payment</h4>
+
+            <div>
+                <input type="radio" id="credit" name="paymentMethod" checked required>
+                <label for="credit">Credit card</label>
+            </div>
+
+            <div>
+                <input type="radio" id="debit" name="paymentMethod" required>
+                <label for="debit">Debit card</label>
+            </div>
+
+            <div>
+                <input type="radio" id="paypal" name="paymentMethod" required>
+                <label for="paypal">PayPal</label>
+            </div>
+
+            <div>
+                <label for="cc-name">Name on card</label>
+                <input type="text" id="cc-name" />
+                <small>Full name as displayed on card</small>
+            </div>
+
+            <div>
+                <label for="cc-number">Credit card number</label>
+                <input type="text" id="cc-number" required>
+                <div>
+                    Credit number is required
+                </div>
+            </div>
+
+            <div>
+                <label for="cc-expiration">Expiration</label>
+                <input type="text" id="cc-expiration" required>
+                <div>
+                    Expiration date required
+                </div>
+            </div>
+
+            <div>
+                <label for="cc-cvv">CVV</label>
+                <input type="text" id="cc-cvv" required>
+                Security code required
+            </div>
+
+            <hr>
+
+            <button type="submit">Continue to checkout</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2017-2022 Company Name</p>
+        <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Support</a></li>
+        </ul>
+    </footer>
+    
+</body>
+</html>
